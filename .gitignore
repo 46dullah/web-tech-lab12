@@ -1,0 +1,3 @@
+# Ignore log files and local configuration
+*.log
+config.local.php
